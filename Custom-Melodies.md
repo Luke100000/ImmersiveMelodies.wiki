@@ -1,0 +1,23 @@
+# Custom Melodies
+
+If not explicitly disabled by the server owner, every player can upload custom melodies by dropping a [MIDI](https://www.midi.org/) or [ABC](https://abcnotation.com/) file. The later one requires internet connection to be converted.
+
+## Where to find?
+Spread over the internet, but here is a list with over a million files:
+* [ABC tunes](https://abcnotation.com/tunes)
+* [Awesome MIDI Sources](https://github.com/albertmeronyo/awesome-midi-sources)
+
+## Datapack
+Download the [Example Datapack]() and replace the example file with your custom MIDIs.
+* You can use directories to manage larger collections
+* You can NOT use ABCs here, only MIDI. Technical limitations, but you may use my [online converter]().
+* Make sure to stay conform to the Minecraft Identifier syntax, that is only lower case abc, numbers and underscore should be used.
+
+## Why internet access?
+* Immersive Melodies only supports MIDI, ABC files are converted via a server. The server does not store your files.
+
+## Why no MP3, OGG, etc?
+* The point of Immersive Melodies are melodies. MIDI (or ABC) contains individual notes, which can be played on every instrument, in a compact format. With melodies being only a fraction in size, it is also not a burden for servers.
+
+### But I want to!
+You can use audio-to-MIDI converters, e.g. [Basic Pitch](https://basicpitch.spotify.com/), but obviously the quality will suffer.
