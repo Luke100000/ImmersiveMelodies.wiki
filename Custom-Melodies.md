@@ -1,6 +1,6 @@
 # Custom Melodies
 
-If not explicitly disabled by the server owner, every player can upload custom melodies by dropping a [MIDI](https://www.midi.org/) or [ABC](https://abcnotation.com/) file. The later one requires internet connection to be converted.
+If not explicitly disabled by the server owner, every player can upload custom melodies by **dropping a [MIDI](https://www.midi.org/) or [ABC](https://abcnotation.com/) file** in the melody screen. The later one requires internet connection to be converted.
 
 ## Where to find?
 Spread over the internet, but here is a list with over a million files:
