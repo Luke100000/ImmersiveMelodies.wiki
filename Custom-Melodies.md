@@ -10,7 +10,7 @@ Spread over the internet, but here is a list with over a million files:
 ## Datapack
 Download the [Example Datapack](https://github.com/Luke100000/ImmersiveMelodies/raw/1.20.1/exampleDatapack.zip) and replace the example file with your custom MIDIs.
 * You can use directories to manage larger collections
-* You can NOT use ABCs here, only MIDI. Technical limitations, but you may use my [online converter]().
+* You can NOT use ABCs here, only MIDI. Technical limitations, but you may use my [online converter](https://api.conczin.net/convert/midi).
 * Make sure to stay conform to the Minecraft Identifier syntax, that is only lower case abc, numbers and underscore should be used.
 
 ## Why internet access?
