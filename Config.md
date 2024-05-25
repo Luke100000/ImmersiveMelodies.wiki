@@ -9,3 +9,5 @@ Some information about the config:
 * `mobInstrumentFactors` A mapping between entity ids and their chance that they spawn with a random instrument.
 
 * `forceMobsToPickUp` Forces mobs to pickup and prefer instruments, unrelated to their local difficulty.
+
+* `maxAudibleDistance` The maximum distance sounds are updated: it is NOT the `attenuation_distance` and increasing this value without a resource pack has no effect!
