@@ -2,6 +2,9 @@
 
 If not explicitly disabled by the server owner, every player can upload custom melodies by **dropping a [MIDI](https://www.midi.org/) or [ABC](https://abcnotation.com/) file** in the melody screen. The later one requires internet connection to be converted.
 
+![2025-03-08_12-27](https://github.com/user-attachments/assets/92f8ab70-2230-45b8-99d2-c9d935dba1fd)
+
+
 ## Where to find?
 Spread over the internet, but here are some common sources:
 * [NanoMIDI](https://nanomidi.net/)
