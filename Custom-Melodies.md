@@ -30,4 +30,12 @@ Click the sheet icon to manually select tracks.
 The point of Immersive Melodies is melodies. MIDI (or ABC) contains individual notes, which can be played on every instrument, in a compact format. With melodies being only a fraction in size, it is also not a burden for servers.
 
 ### But I want to!
-You can use audio-to-MIDI converters, e.g. [Basic Pitch](https://basicpitch.spotify.com/), but obviously the quality will suffer.
+You can use audio-to-MIDI converters, e.g. [Basic Pitch](https://basicpitch.spotify.com/), but the quality will suffer.
+
+## Melody Names and Translations
+
+If the file name is not enough (non-Latin characters or language-specific translations), use the localization key `immersive_melodies.melodies.<file_name>` to translate.
+
+```json
+  "immersive_melodies.melodies.drunken_sailor": "What Shall We Do with the Drunken Sailor?",
+```
