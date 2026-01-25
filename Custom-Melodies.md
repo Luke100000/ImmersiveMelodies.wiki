@@ -10,6 +10,7 @@ Spread over the internet, but here are some common sources:
 * [NanoMIDI](https://nanomidi.net/)
 * [ABC tunes](https://abcnotation.com/tunes)
 * [Awesome MIDI Sources](https://github.com/albertmeronyo/awesome-midi-sources)
+* [Vanilama's collection](https://github.com/Vanilama-modded/Free-Midi-Files-for-Immersive-Melodies)
 
 ## Datapack
 Download the [Example Datapack](https://github.com/Luke100000/ImmersiveMelodies/raw/1.20.1/exampleDatapack.zip) and replace the example file with your custom MIDIs.
