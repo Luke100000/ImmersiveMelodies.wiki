@@ -7,7 +7,6 @@ If not explicitly disabled by the server owner, every player can upload custom m
 
 ## Where to find?
 Spread over the internet, but here are some common sources:
-* [NanoMIDI](https://nanomidi.net/)
 * [ABC tunes](https://abcnotation.com/tunes)
 * [Awesome MIDI Sources](https://github.com/albertmeronyo/awesome-midi-sources)
 * [Vanilama's collection](https://github.com/Vanilama-modded/Free-Midi-Files-for-Immersive-Melodies)
